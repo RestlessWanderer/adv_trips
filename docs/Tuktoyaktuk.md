@@ -31,6 +31,7 @@ Planning for a two week trip centered around the Dust 2 Dawson rally which is Ju
 
 ### POIs
 
+Dempster highway fuel:  Eagle plains [km 364], Ft McPherson [km 557], Inuvik [km 746], Tuktoyaktuk [km 886]
 
 ### Packing List
 
