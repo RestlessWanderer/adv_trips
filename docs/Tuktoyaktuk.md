@@ -11,22 +11,23 @@ Planning for a two week trip centered around the Dust 2 Dawson rally which is Ju
 
 ### Rough Itinerary
 
-1. Ferry from Bellingham, WA to Haines, AK. [3 days arrives at 11:00] 
+- Ferry from Bellingham, WA to Haines, AK. [3 days arrives at 11:00] 
 
-2. Haines -> Valdez -> Fairbanks -> Dawson City [1440 mi / 3.5 days]
+- Haines -> Valdez -> Fairbanks -> Dawson City [1440 mi / 3.5 days]
 
-3. Dust to Dawson rally [2 days] 
+- Dust to Dawson rally [2 days] 
 
-4. Dawson city -> Tuktoyaktuk [575mi / 2 days]
+- Dawson city -> Tuktoyaktuk [575mi / 2 days]
 
-5. Tuktoyaktuk -> Prince George, BC [1864mi / 4 days]
+- Tuktoyaktuk -> Prince George, BC [1864mi / 4 days]
 
-6. Group split.  Julio go down to portland and Eric/Phil ride back home. Jordan TBD
+- Group split.  Julio go down to portland and Eric/Phil ride back home. Jordan TBD
 
-6.1 [Eric/Phil] Prince George -> North Bay, ON [3834km / 4 days]
-6.2 [Julio] Prince George -> Portland [1169mi] 
+  - [Eric/Phil] Prince George -> North Bay, ON [3834km / 4 days]
 
-8. Group split. Final day home
+  - [Julio] Prince George -> Portland [1169mi] 
+
+- Eric/Phil split. Final day home
 
 ### POIs
 
